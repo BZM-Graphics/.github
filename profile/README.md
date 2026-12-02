@@ -56,7 +56,7 @@ This repository features tools, plugins, and resources built internally to suppo
 ## 🖼️ Portfolio
 
 See our latest client work across fashion, beauty, tech, and furniture:  
-📁 **[Portfolio →](https://www.bzmgraphics.com/portfolio)**
+📁 **[Portfolio →](https://www.bzmgraphics.com/works)**
 
 ---
 
@@ -72,7 +72,6 @@ We regularly share insights on product photography, lighting, retouching trends,
 - 🌐 Website: [bzmgraphics.com](https://www.bzmgraphics.com)
 - 📧 Email: hello@bzmgraphics.com
 - ☎️ Dhaka: +8802 55020348  
-- ☎️ Dubai: +971 58 571 8686  
 - ☎️ Texas: +1 737 307 3852
 
 📅 **Free 30-minute consultation** available via the website.
